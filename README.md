@@ -1,0 +1,2 @@
+# collegeCanteen-jenkinsBased
+DEMO PROJECT FOR TO RUN AND CHECKS THE DEVOPS 
